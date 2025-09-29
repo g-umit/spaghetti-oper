@@ -1,0 +1,1469 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speisekarte - Spaghetti Oper</title>
+    <meta name="description" content="Vollständige Speisekarte des Spaghetti Oper Restaurants in Mannheim. Antipasti, Primi Piatti, Secondi Piatti, Dolci und Getränke.">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Vintage Opera Poster Design */
+        body {
+            background: 
+                /* Vintage paper texture */
+                radial-gradient(circle at 20% 30%, rgba(139, 69, 19, 0.15) 2px, transparent 2px),
+                radial-gradient(circle at 80% 70%, rgba(160, 82, 45, 0.12) 1px, transparent 1px),
+                radial-gradient(circle at 60% 20%, rgba(101, 67, 33, 0.1) 1px, transparent 1px),
+                /* Base vintage poster background */
+                linear-gradient(135deg, 
+                    #f4f0e6 0%,     /* Warm cream */
+                    #e8dcc0 20%,    /* Light beige */
+                    #d4af37 40%,    /* Golden */
+                    #b8860b 60%,    /* Dark golden */
+                    #8b4513 80%,    /* Saddle brown */
+                    #654321 100%    /* Dark brown */
+                );
+            min-height: 100vh;
+            font-family: 'Playfair Display', serif;
+            color: #3d2914;
+        }
+        
+        .menu-page {
+            padding: 40px 0 0;
+            max-width: 800px;
+            margin: 80px auto;
+            background: 
+                /* Vintage poster background */
+                linear-gradient(135deg, 
+                    #f4f0e6 0%,     /* Warm cream */
+                    #e8dcc0 25%,    /* Light beige */
+                    #d4af37 50%,    /* Golden center */
+                    #b8860b 75%,    /* Dark golden */
+                    #8b4513 100%    /* Saddle brown */
+                );
+            border: 8px solid;
+            border-image: linear-gradient(45deg, #654321, #d4af37, #8b4513, #b8860b) 1;
+            border-radius: 0;
+            box-shadow: 
+                /* Classic poster shadow */
+                0 0 0 4px #d4af37,
+                0 0 0 8px #8b4513,
+                0 20px 60px rgba(101, 67, 33, 0.6),
+                inset 0 0 100px rgba(244, 240, 230, 0.3);
+            position: relative;
+        }
+        
+        /* Vintage Opera Poster Header */
+        .menu-page::before {
+            content: '';
+            position: absolute;
+            top: -4px;
+            left: -4px;
+            right: -4px;
+            bottom: -4px;
+            background: 
+                linear-gradient(45deg, 
+                    #654321 0%, 
+                    #8b4513 25%, 
+                    #d4af37 50%, 
+                    #8b4513 75%, 
+                    #654321 100%
+                );
+            z-index: -1;
+        }
+        
+        .menu-header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 0 20px;
+            background: 
+                linear-gradient(135deg, 
+                    #8b4513 0%, 
+                    #d4af37 50%, 
+                    #8b4513 100%
+                );
+            border: 4px solid #654321;
+            position: relative;
+            box-shadow: 
+                inset 0 0 50px rgba(244, 240, 230, 0.3),
+                0 10px 30px rgba(101, 67, 33, 0.4);
+        }
+        
+        .menu-header::before {
+            content: '★ SPEISEKARTE ★';
+            position: absolute;
+            top: -29px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #654321;
+            color: #d4af37;
+            padding: 11.5px 43px;
+            font-size: 1.73rem;
+            font-weight: 900;
+            letter-spacing: 4.3px;
+            border: 2.9px solid #d4af37;
+            min-width: 360px;
+            text-align: center;
+            white-space: nowrap;
+        }
+        
+
+        
+
+        
+        .menu-header .logo {
+            height: 180px;
+            margin: 50px 0 0;
+            filter:  
+                brightness(1.2) 
+                contrast(1.3)
+                drop-shadow(3px 3px 6px rgba(101, 67, 33, 0.6));
+        }
+        
+        /* Vintage Opera Poster Universal Styles */
+        .welcome-text,
+        .allergen-section {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 25px;
+            background: 
+                linear-gradient(135deg, 
+                    #f4f0e6 0%, 
+                    #e8dcc0 50%, 
+                    #d4af37 100%
+                );
+            border: 4px solid #8b4513;
+            position: relative;
+            box-shadow: 
+                inset 0 0 30px rgba(244, 240, 230, 0.5),
+                0 8px 25px rgba(101, 67, 33, 0.4);
+        }
+        
+        .menu-section {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 25px;
+            background: 
+                linear-gradient(135deg, 
+                    #f4f0e6 0%, 
+                    #e8dcc0 50%, 
+                    #d4af37 100%
+                );
+            position: relative;
+            border: 3px solid;
+            border-image: linear-gradient(45deg, #8b4513, #d4af37, #654321, #b8860b) 1;
+        }
+        
+       
+        
+        .welcome-text h2,
+        .section-header h2 {
+            color: #654321;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+            text-shadow: 
+                2px 2px 0px #d4af37,
+                4px 4px 8px rgba(101, 67, 33, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .welcome-text p,
+        .item-description {
+            color: #654321;
+            line-height: 1.8;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-shadow: 1px 1px 2px rgba(212, 175, 55, 0.3);
+        }
+        
+        .menu-sections {
+            max-width: 1200px;
+            margin: 0 auto;
+            
+        }
+        
+        /* Vintage Opera Section Headers */
+        .section-header {
+            background: 
+                linear-gradient(135deg, 
+                    #8b4513 0%, 
+                    #d4af37 50%, 
+                    #8b4513 100%
+                );
+            color: #f4f0e6;
+            padding: 25px;
+            text-align: center;
+            position: relative;
+            border: 4px solid #654321;
+            margin: -4px -4px 20px -4px;
+            text-shadow: 
+                3px 3px 0px #654321,
+                6px 6px 10px rgba(0, 0, 0, 0.5);
+        }
+        
+
+        
+        .section-header h2 {
+            font-size: 2.8rem;
+            margin: 0;
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+            letter-spacing: 2px;
+        }
+        
+        .section-header p {
+            font-size: 1.2rem;
+            margin: 15px 0 0;
+            opacity: 0.9;
+            font-style: italic;
+            text-shadow: none;
+        }
+        
+        
+        
+        /* Vintage Opera Menu Items */
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 20px;
+            padding: 20px 20px 28px 20px;
+            border: 2px solid #8b4513;
+            position: relative;
+            box-shadow: 
+                inset 0 0 20px rgba(244, 240, 230, 0.7),
+                0 4px 15px rgba(101, 67, 33, 0.3);
+        }
+        
+        .menu-item::before {
+            content: '';
+            position: absolute;
+            top: 8px;
+            left: 10px;
+            color: #d4af37;
+            font-size: 1.2rem;
+            text-shadow: none;
+        }
+        
+        .menu-item:last-child {
+            margin-bottom: 0;
+        }
+        
+        .item-info {
+            flex: 1;
+            margin-left: 25px;
+        }
+        
+        .item-number {
+            font-weight: 900;
+            color: #8b4513;
+            position: absolute;
+            top: 8px;
+            left: 10px;
+            font-size: 1.2rem;
+            text-shadow: none;
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .item-title {
+            font-size: 1.2rem;
+            font-weight: 900;
+            color: #654321;
+            margin-bottom: 10px;
+            font-family: 'Playfair Display', serif;
+            text-shadow: none;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        
+        /* item-description already styled in universal styles above */
+        
+        .allergen-info {
+            font-size: 0.9rem;
+            color: #8b4513;
+            font-style: italic;
+            font-weight: 600;
+        }
+        
+        .item-price {
+            font-size: 1.4rem;
+            font-weight: 900;
+            color: #cd7f32;
+            min-width: 120px;
+            text-align: right;
+            position: absolute;
+            bottom: 8px;
+            right: 10px;
+            text-shadow: none;
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .recommendation {
+            background: 
+                linear-gradient(135deg, 
+                    #f4f0e6 0%, 
+                    #e8dcc0 50%, 
+                    #d4af37 100%
+                );
+        }
+        
+        .recommendation .section-header {
+            background: transparent;
+        }
+        
+        .back-button {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: inline-block;
+            padding: 10px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            color: #fff;
+            text-transform: uppercase;
+            text-decoration: none;
+            border: none;
+            border-radius: 50px;
+            background: linear-gradient(145deg, #d4af37, #ffd700, #d4af37);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            overflow: hidden;
+            cursor: pointer;
+            z-index: 1000;
+            font-family: 'Playfair Display', serif;
+            opacity: 1;
+        }
+
+        .back-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.3) 50%, rgba(255, 255, 255, 0) 100%);
+            transition: all 0.5s ease;
+        }
+
+        .back-button:hover::before {
+            left: 100%;
+        }
+
+        .back-button:hover {
+            transform: translateX(-50%) scale(1.05);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+        }
+        .back-button.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+        
+
+        
+        .back-button i {
+            margin-right: 8px;
+        }
+        
+        .allergen-section {
+            background: 
+                radial-gradient(ellipse at center, 
+                    rgba(249, 246, 240, 0.9) 0%, 
+                    rgba(232, 220, 192, 0.8) 100%
+                );
+            padding: 40px;
+            margin-top: 60px;
+            border-radius: 25px;
+            border: 2px solid rgba(139, 69, 19, 0.3);
+            box-shadow: 
+                inset 0 0 30px rgba(139, 69, 19, 0.1),
+                0 10px 30px rgba(139, 69, 19, 0.2);
+            position: relative;
+        }
+        
+        .allergen-section::before {
+            content: '⚜ Allergen-Informationen ⚜';
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: 
+                linear-gradient(45deg, 
+                    #f9f6f0 0%, 
+                    #e8dcc0 50%, 
+                    #d0b878 100%
+                );
+            padding: 8px 25px;
+            border-radius: 20px;
+            color: rgba(139, 69, 19, 0.8);
+            font-size: 1rem;
+            font-weight: 600;
+            border: 1px solid rgba(139, 69, 19, 0.3);
+        }
+        
+        .allergen-section h3 {
+            color: rgba(139, 69, 19, 0.9);
+            margin-bottom: 30px;
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            text-align: center;
+            text-shadow: 1px 1px 2px rgba(139, 69, 19, 0.2);
+            margin-top: 20px;
+        }
+        
+        .allergen-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            text-align: left;
+        }
+        
+        .allergen-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 5px 0;
+            border-bottom: 1px solid #eee;
+            text-align: left;
+        }
+        
+        /* Responsive Design - Mobile First Approach */
+        
+        /* Tablet and smaller screens */
+        @media (max-width: 768px) {
+            .menu-page {
+                padding: 20px 0 0;
+                margin: 0 auto;
+                max-width: 95%;
+                margin-top: -35px;
+            }
+            .back-button {
+                bottom: 15px;
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            
+            .menu-header .logo {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 100%;
+            }
+            
+            .menu-header::before {
+                font-size: 1.4rem;
+                padding: 8px 25px;
+                min-width: 280px;
+                top: -20px;
+            }
+            
+            .section-header h2 {
+                font-size: 2rem;
+            }
+            
+            .section-header p {
+                font-size: 1rem;
+            }
+            
+
+            
+            .menu-item {
+                flex-direction: column;
+                padding: 15px 15px 22px 50px;
+                margin-bottom: 15px;
+                position: relative;
+            }
+            
+            .item-info {
+                margin-left: 0;
+                margin-bottom: 10px;
+            }
+            
+            .item-number {
+                position: absolute;
+                top: 8px;
+                left: 10px;
+                margin-bottom: 5px;
+                font-size: 1rem;
+            }
+            
+            .allergen-section::before {
+                padding: 10px 30px;
+                min-width: 300px;
+                font-size: 1.1rem;
+            }
+            
+            .item-title {
+                font-size: 1rem;
+                margin-bottom: 8px;
+            }
+            
+            .item-price {
+                position: absolute;
+                bottom: 8px;
+                right: 10px;
+                text-align: right;
+                margin-top: 10px;
+                font-size: 1.2rem;
+                min-width: auto;
+            }
+            
+            .back-button {
+                position: fixed;
+                bottom: 15px;
+                left: 50%;
+                transform: translateX(-50%);
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+            
+            .allergen-grid {
+                grid-template-columns: 1fr;
+                gap: 10px;
+                text-align: left;
+            }
+            
+            .footer {
+                text-align: center;
+            }
+            
+            .footer-content {
+                text-align: center;
+            }
+            
+            .footer-section {
+                text-align: center;
+            }
+            
+            .footer-logo {
+                text-align: center;
+            }
+            
+            .footer-logo-img {
+                display: block;
+                margin: 0 auto;
+            }
+            
+            .social-links {
+                text-align: center;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 100%;
+            }
+            
+            .social-links a {
+                display: inline-block;
+                margin: 0 5px;
+                text-align: center;
+            }
+            
+            .welcome-text h2,
+            .section-header h2 {
+                font-size: 2rem;
+                margin-bottom: 15px;
+            }
+            
+            .welcome-text p {
+                font-size: 1rem;
+                line-height: 1.6;
+            }
+        }
+
+        /* Mobile phones */
+        @media (max-width: 480px) {
+            .menu-page {
+                padding: 15px 0 0;
+                margin: 0 auto;
+                max-width: 98%;
+                margin-top: -35px;
+            }
+            .back-button {
+                bottom: 10px;
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            
+            .menu-header .logo {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 100%;
+            }
+            
+            .menu-header::before {
+                font-size: 1.2rem;
+                padding: 6px 20px;
+                min-width: 240px;
+                top: -15px;
+                letter-spacing: 2px;
+            }
+            
+            .section-header {
+                padding: 15px;
+                margin: -4px -4px 15px -4px;
+            }
+            
+            .section-header h2 {
+                font-size: 1.8rem;
+                margin-bottom: 10px;
+            }
+            
+            .section-header p {
+                font-size: 0.9rem;
+            }
+            
+
+            
+            .menu-item {
+                padding: 12px 12px 18px 45px;
+                margin-bottom: 12px;
+                position: relative;
+            }
+            
+            .item-title {
+                font-size: 0.9rem;
+                letter-spacing: 0.5px;
+            }
+            
+            .item-price {
+                font-size: 1.1rem;
+            }
+            
+            .back-button {
+                position: fixed;
+                bottom: 10px;
+                left: 50%;
+                transform: translateX(-50%);
+                padding: 8px 16px;
+                font-size: 0.8rem;
+            }
+            
+            .welcome-text,
+            .menu-section,
+            .allergen-section {
+                padding: 15px;
+                margin-bottom: 20px;
+            }
+            
+            .welcome-text h2 {
+                font-size: 1.8rem;
+            }
+            
+            .welcome-text p {
+                font-size: 0.9rem;
+            }
+            
+            .allergen-section::before {
+                padding: 8px 22px;
+                min-width: 240px;
+                font-size: 0.9rem;
+            }
+            
+            .footer {
+                text-align: center;
+            }
+            
+            .footer-content {
+                text-align: center;
+            }
+            
+            .footer-section {
+                text-align: center;
+            }
+            
+            .footer-logo {
+                text-align: center;
+            }
+            
+            .footer-logo-img {
+                display: block;
+                margin: 0 auto;
+            }
+            
+            .social-links {
+                text-align: center;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 100%;
+            }
+            
+            .social-links a {
+                display: inline-block;
+                margin: 0 5px;
+                text-align: center;
+            }
+        }
+
+        /* Extra small devices */
+        @media (max-width: 320px) {
+            .menu-page {
+                padding: 10px 0 0;
+                margin: 0 auto;
+                margin-top: -25px;
+            }
+            .back-button {
+                bottom: 8px;
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            
+            .menu-header .logo {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 100%;
+            }
+            
+            .menu-header::before {
+                font-size: 1rem;
+                padding: 5px 15px;
+                min-width: 200px;
+                top: -12px;
+                letter-spacing: 1px;
+            }
+            
+            .menu-item {
+                padding: 10px 10px 16px 40px;
+                margin-bottom: 10px;
+                position: relative;
+            }
+            
+            .item-title {
+                font-size: 0.8rem;
+            }
+            
+            .allergen-section::before {
+                padding: 6px 18px;
+                min-width: 200px;
+                font-size: 0.8rem;
+            }
+            
+            .footer {
+                text-align: center;
+            }
+            
+            .footer-content {
+                text-align: center;
+            }
+            
+            .footer-section {
+                text-align: center;
+            }
+            
+            .footer-logo {
+                text-align: center;
+            }
+            
+            .footer-logo-img {
+                display: block;
+                margin: 0 auto;
+            }
+            
+            .social-links {
+                text-align: center;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 100%;
+            }
+            
+            .social-links a {
+                display: inline-block;
+                margin: 0 5px;
+                text-align: center;
+            }
+            
+            .item-number {
+                position: absolute;
+                top: 4px;
+                left: 6px;
+                font-size: 0.8rem;
+            }
+            
+            .item-price {
+                position: absolute;
+                bottom: 4px;
+                right: 6px;
+                font-size: 1rem;
+            }
+            
+            .section-header h2 {
+                font-size: 1.6rem;
+            }
+        }
+
+        /* All hover effects removed from speisekarte */
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/images/finalLogo.png" alt="Spaghetti Oper Logo" class="nav-logo-img">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#home" class="nav-link">Start</a></li>
+                <li><a href="index.html#about" class="nav-link">Über uns</a></li>
+                <li><a href="index.html#menu" class="nav-link">Speisekarte</a></li>
+                <li><a href="index.html#reservation" class="nav-link">Reservierung</a></li>
+                <li><a href="index.html#contact" class="nav-link">Kontakt</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <a href="index.html" class="back-button">
+        <i class="fas fa-arrow-left"></i>Zurück
+    </a>
+
+    <!-- Menu Page -->
+    <section class="menu-page">
+        <div class="container">
+            <div class="menu-header">
+                <img src="assets/images/finalLogo.png" alt="Spaghetti Oper Logo" class="logo">
+            </div>
+
+            <div class="welcome-text">
+                <h2>Herzlich Willkommen in der Spaghetti Oper!</h2>
+                <p>Wir freuen uns, Sie mit hausgemachten Nudelspezialitäten verwöhnen zu dürfen.</p>
+                <p>In unserem Haus wird eine alte Tradition zur Pasta Herstellung mit viel Liebe fortgeführt.</p>
+                <p>Wir wünschen Ihnen einen schönen Abend!</p>
+                <p><strong>… Ihr Spaghetti Oper-Team …</strong></p>
+                <p><em>Unsere Übersicht der verwendeten Zusatzstoffe (Zahlen) und Allergene (Buchstaben) finden Sie auf den letzten beiden Seiten dieser Speisekarte.</em></p>
+            </div>
+
+            <div class="menu-sections">
+                <!-- Empfehlung Section -->
+                <div class="menu-section">
+                    <div class="section-header">
+                        <h2>Empfehlung</h2>
+                        <p>Unsere Spezialitäten</p>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-number">120</div>
+                                <div class="item-title">Knackiger Rucola mit frisch gehobeltem Parmesan und Tomaten mit Brotkorb</div>
+                                <div class="allergen-info">A, H, L, U, V</div>
+                            </div>
+                            <div class="item-price">12,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">
+                                    <span class="item-number">121</span>
+                                    mit gebratener Geflügelleber und Kürbiskernöl
+                                </div>
+                            </div>
+                            <div class="item-price">16,50 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">
+                                    <span class="item-number">122</span>
+                                    mit Entenbrust und Feigensenf
+                                </div>
+                                <div class="allergen-info">2, X</div>
+                            </div>
+                            <div class="item-price">21,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">
+                                    <span class="item-number">193</span>
+                                    Spaghetti mit gebratenem Rucola Kirschtomaten und Chili in Olivenöl
+                                </div>
+                                <div class="allergen-info">1, 4, A, H, U</div>
+                            </div>
+                            <div class="item-price">15,50 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">
+                                    <span class="item-number">194</span>
+                                    Würfel von Schweinefilet in Dijonsenfsahnesauce mit Birnen und grünen Nudeln
+                                </div>
+                                <div class="allergen-info">1, 4, A, H, L, U, V</div>
+                            </div>
+                            <div class="item-price">22,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">
+                                    <span class="item-number">195</span>
+                                    Tournedos vom argentinischen Rinderfilet (200g) auf Dijonsenfsahnesauce mit Schnittlauchbutter-Spaghetti
+                                </div>
+                                <div class="allergen-info">1, 4, A, H, L, U, V</div>
+                            </div>
+                            <div class="item-price">30,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">
+                                    <span class="item-number">196</span>
+                                    Argentinisches Rumpsteak (220g) auf Balkankäse-Chillisauce mit gebratenem Rucola und Kartoffelecken
+                                </div>
+                                <div class="allergen-info">1,4, L</div>
+                            </div>
+                            <div class="item-price">28,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">
+                                    <span class="item-number">197</span>
+                                    Fünf Garnelen in Mango-Chilisahnesauce an grünen Spaghetti mit Pfannengemüse
+                                </div>
+                                <div class="allergen-info">1,4, A, H, L, U, G</div>
+                            </div>
+                            <div class="item-price">26,00 €</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vorspeisen Section -->
+                <div class="menu-section">
+                    <div class="section-header">
+                        <h2>Vorspeisen</h2>
+                        <p>Zu Allem servieren wir Brot, es sei denn, es ist schon bei der Vorspeise dabei</p>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Cremige Tomatensuppe mit Sahne</div>
+                                <div class="allergen-info">1, 4, A, L, U</div>
+                            </div>
+                            <div class="item-price">5,50 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Französische Zwiebelsuppe mit Majoran und Käse-Croutons</div>
+                                <div class="allergen-info">1,4, A, L, U</div>
+                            </div>
+                            <div class="item-price">6,60 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Carpaccio vom argentinischen Rinderfilet mit gehobeltem Parmesan und Grissini</div>
+                                <div class="allergen-info">1, 3, A, L, X</div>
+                            </div>
+                            <div class="item-price">15,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Ein Dutzend Schnecken in Knoblauchrahm</div>
+                                <div class="allergen-info">1, 4, 8, A, L, U, Z</div>
+                            </div>
+                            <div class="item-price">10,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Gebackener Balkan-Käse mit Peperoni, Oliven und Knoblauch</div>
+                                <div class="allergen-info">1, 2, 3, 6, 11, A, L, Z</div>
+                            </div>
+                            <div class="item-price">10,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Cantaloupe-Melone unter italienischem Schinken an Salatgarnitur</div>
+                                <div class="allergen-info">A, H, U, V</div>
+                            </div>
+                            <div class="item-price">15,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Caprese - Tomaten mit Mozzarella und Basilikum</div>
+                                <div class="allergen-info">1, 3, A, L, X</div>
+                            </div>
+                            <div class="item-price">10,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Peperoni vom Grill mit Knoblauch, frischen Kräutern und Tzatziki</div>
+                                <div class="allergen-info">1, 2, 3, 11, A, L, X</div>
+                            </div>
+                            <div class="item-price">9,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Tzatziki mit 4 Scheiben Brot</div>
+                                <div class="allergen-info">A, L, X</div>
+                            </div>
+                            <div class="item-price">7,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Knoblauchbrot, Pestobrot oder gemischt – 4 Scheiben</div>
+                                <div class="allergen-info">3, A, H, L, P</div>
+                            </div>
+                            <div class="item-price">6,60 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Vier Bruschetta</div>
+                                <div class="allergen-info">A, H, L, P, X</div>
+                            </div>
+                            <div class="item-price">7,20 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Kleiner bunter Salat mit Chicorée, Tomaten und Gurken</div>
+                                <div class="allergen-info">A, H, U, V</div>
+                            </div>
+                            <div class="item-price">5,50 €</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Salate Section -->
+                <div class="menu-section">
+                    <div class="section-header">
+                        <h2>Salate</h2>
+                        <p>Zu allen Salaten servieren wir Brot</p>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Bunter Salat mit verschiedenen Früchten, Chicorée, Tomaten und Gurken</div>
+                            </div>
+                            <div class="item-price">11,50 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Feldsalat mit geröstetem Speck und Crôutons an hausgemachtem Kartoffeldressing</div>
+                                <div class="allergen-info">1,4, A, L, U</div>
+                                <div class="item-description">• klein</div>
+                            </div>
+                            <div class="item-price">6,50 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Feldsalat mit geröstetem Speck und Crôutons an hausgemachtem Kartoffeldressing</div>
+                                <div class="allergen-info">1,4, A, L, U</div>
+                                <div class="item-description">• groß</div>
+                            </div>
+                            <div class="item-price">12,00 €</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Spaghetti-Klassiker Section -->
+                <div class="menu-section">
+                    <div class="section-header">
+                        <h2>Die Spaghetti-Klassiker</h2>
+                        <p>täglich frisch aus eigener Herstellung - Auf Wunsch auch mit grünen Spaghetti oder grünen Nudeln zu haben!</p>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">
+                                    <span class="item-number">20</span>
+                                    Cassio an Tomatensauce
+                                </div>
+                                <div class="allergen-info">1, 4</div>
+                            </div>
+                            <div class="item-price">10,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">
+                                    <span class="item-number">21</span>
+                                    Nabucco an Knoblauch und Oliven
+                                </div>
+                                <div class="allergen-info">1, 4, 6</div>
+                            </div>
+                            <div class="item-price">11,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">
+                                    <span class="item-number">22</span>
+                                    Radames an Bolognese
+                                </div>
+                                <div class="allergen-info">1, 4</div>
+                            </div>
+                            <div class="item-price">12,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">
+                                    <span class="item-number">23</span>
+                                    Salambo an Tomatensauce mit Speck, Zwiebeln und Paprika
+                                </div>
+                                <div class="allergen-info">1, 3, 4</div>
+                            </div>
+                            <div class="item-price">12,50 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">
+                                    <span class="item-number">24</span>
+                                    Othello an Basilikum-Pesto und Sahne
+                                </div>
+                                <div class="allergen-info">1, 2, 4, L, P</div>
+                            </div>
+                            <div class="item-price">13,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">
+                                    <span class="item-number">25</span>
+                                    Titus an Sahne und Räucherspeck
+                                </div>
+                                <div class="allergen-info">3, L</div>
+                            </div>
+                            <div class="item-price">13,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">
+                                    <span class="item-number">26</span>
+                                    Medea an frischen Champignons und Sahne
+                                </div>
+                                <div class="allergen-info">1, 4, L</div>
+                            </div>
+                            <div class="item-price">14,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">
+                                    <span class="item-number">27</span>
+                                    Norma an Muscheln, Petersilie und Sahne
+                                </div>
+                                <div class="allergen-info">1, 4, L, Z</div>
+                            </div>
+                            <div class="item-price">16,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">
+                                    <span class="item-number">28</span>
+                                    Galathee an Walnüssen, Schinken und Sahne
+                                </div>
+                                <div class="allergen-info">1, 3, 4, 7, L, O</div>
+                            </div>
+                            <div class="item-price">16,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">
+                                    <span class="item-number">29</span>
+                                    Figaro an Tomatensauce mit Mozzarella und Pesto überbacken
+                                </div>
+                                <div class="allergen-info">1, 2, 4, L, P</div>
+                            </div>
+                            <div class="item-price">14,50 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">
+                                    <span class="item-number">30</span>
+                                    Traviata an Gorgonzola und Sahne
+                                </div>
+                                <div class="allergen-info">1, 4, L</div>
+                            </div>
+                            <div class="item-price">15,50 €</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dessert Section -->
+                <div class="menu-section">
+                    <div class="section-header">
+                        <h2>Dessert</h2>
+                        <p>Süße Abschlüsse</p>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Gemischtes Eis mit Sahne - drei Kugeln</div>
+                                <div class="allergen-info">L</div>
+                            </div>
+                            <div class="item-price">8,50 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Eine Kugel Eis</div>
+                                <div class="allergen-info">L</div>
+                            </div>
+                            <div class="item-price">2,50 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Vanilleeis mit heißen Himbeeren und Sahne</div>
+                                <div class="allergen-info">L</div>
+                            </div>
+                            <div class="item-price">10,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Warmer Apfelstrudel an Vanilleeis und Sahne</div>
+                                <div class="allergen-info">A, L</div>
+                            </div>
+                            <div class="item-price">8,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Tiramisu</div>
+                                <div class="allergen-info">A, H, L</div>
+                                <div class="item-description">• klein</div>
+                            </div>
+                            <div class="item-price">5,30 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Tiramisu</div>
+                                <div class="allergen-info">A, H, L</div>
+                                <div class="item-description">• groß</div>
+                            </div>
+                            <div class="item-price">9,50 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Mousse au Chocolat</div>
+                                <div class="allergen-info">L</div>
+                            </div>
+                            <div class="item-price">9,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Extra Sahne</div>
+                                <div class="allergen-info">L</div>
+                            </div>
+                            <div class="item-price">1,00 €</div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-info">
+                                <div class="item-title">Dessertplatte für zwei oder mehr Personen… von allem etwas und mehr…</div>
+                            </div>
+                            <div class="item-price">Pro Person 14,00 €</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Allergen Section -->
+                <div class="allergen-section">
+                    <h3>Allergen-Dokumentation</h3>
+                    <div class="allergen-grid">
+                        <div>
+                            <div class="allergen-item">
+                                <span><strong>A</strong> – Weizen sowie daraus hergestellte Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>B</strong> – Roggen sowie daraus hergestellte Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>C</strong> – Gerste sowie daraus hergestellte Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>D</strong> – Hafer sowie daraus hergestellte Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>E</strong> – Dinkel sowie daraus hergestellte Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>F</strong> – Khorasan-Weizen sowie daraus hergestellte Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>G</strong> – Krebstiere und daraus gewonnene Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>H</strong> – Eier und daraus gewonnene Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>I</strong> – Fische und daraus gewonnene Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>J</strong> – Erdnüsse und daraus gewonnene Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>K</strong> – Sojabohnen und daraus gewonnene Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>L</strong> – Milch und daraus gewonnene Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>M</strong> – Mandeln (Amygdalus communis L.) sowie daraus gewonnene Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>N</strong> – Haselnüsse (Corylus avellana) sowie daraus gewonnene Erzeugnisse</span>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="allergen-item">
+                                <span><strong>O</strong> – Walnüsse (Uglans regia) sowie daraus gewonnene Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>P</strong> – Kaschunüsse (Anacardium occidentale) sowie daraus gewonnene Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>Q</strong> – Pecannüsse (Carya illinoiesis [Wagenh.], K. Koch) sowie daraus gewonnene Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>R</strong> – Paranüsse (Bertholletia excelsa) sowie daraus gewonnene Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>S</strong> – Pistazien (Pistacia vera) sowie daraus gewonnene Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>T</strong> – Macadamia- oder Queenslandnüsse (Macadamia ternifolia) sowie daraus gewonnene Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>U</strong> – Sellerie sowie daraus gewonnene Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>V</strong> – Senf und daraus gewonnene Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>W</strong> – Sesamsamen und daraus gewonnene Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>X</strong> – Schwefeldioxid und Sulfite</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>Y</strong> – Lupinen und daraus gewonnene Erzeugnisse</span>
+                            </div>
+                            <div class="allergen-item">
+                                <span><strong>Z</strong> – Weichtiere und daraus gewonnene Erzeugnisse</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+        <img src="assets/images/finalLogo.png" alt="Spaghetti Oper Logo" class="footer-logo-img">
+                    </div>
+                    <p>Authentische Küche seit über 30 Jahren</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Öffnungszeiten</h4>
+                    <p>Mo: Geschlossen</p>
+                    <p>Di-Sa: 17:00 - 1:30</p>
+                    <p>So: 17:00 - 00:00</p>
+                    <p>Warme Küche bis 30 Min. vor Schluss</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontakt</h4>
+                    <p>0621 151964</p>
+                    <p>info@spaghetti-oper.de</p>
+                    <p>K2, 31, 68159 Mannheim</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Spaghetti Oper. Alle Rechte vorbehalten.</p>
+                <div class="legal-info">
+                    <h4>Impressum</h4>
+                    <p><strong>Verantwortlich:</strong> Spaghetti Oper im Neuen Geheimrat, Herr Khouder</p>
+                    <p><strong>Umsatzsteuer-ID:</strong> DE452517937</p>
+                    <p><strong>Aufsichtsbehörde:</strong> Stadt Mannheim, Fachbereich Sicherheit und Ordnung, Karl-Ludwig-Str. 28-30, 68165 Mannheim</p>
+                    <p><a href="datenschutz.html" target="_blank" rel="noopener noreferrer">Datenschutzbestimmungen</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    <script>
+        // Fix for menu content disappearing issue
+        window.addEventListener('pageshow', (event) => {
+            if (event.persisted) {
+                // Page was loaded from cache (back button)
+                window.location.reload();
+            }
+        });
+
+        // Ensure menu content is visible on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuPage = document.querySelector('.menu-page');
+            const menuSections = document.querySelector('.menu-sections');
+            
+            if (menuPage && menuSections) {
+                // Force visibility
+                menuPage.style.display = 'block';
+                menuPage.style.visibility = 'visible';
+                menuPage.style.opacity = '1';
+                
+                menuSections.style.display = 'block';
+                menuSections.style.visibility = 'visible';
+                menuSections.style.opacity = '1';
+                
+                // Ensure all menu items are visible
+                const menuItems = document.querySelectorAll('.menu-item');
+                menuItems.forEach(item => {
+                    item.style.display = 'flex';
+                    item.style.visibility = 'visible';
+                    item.style.opacity = '1';
+                });
+            }
+        });
+
+        // Additional fix for mobile devices
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                const menuPage = document.querySelector('.menu-page');
+                if (menuPage) {
+                    menuPage.style.display = 'block';
+                    menuPage.style.visibility = 'visible';
+                    menuPage.style.opacity = '1';
+                }
+            }, 100);
+        });
+
+        // Fix for Safari/iOS specific issues
+        if (navigator.userAgent.includes('Safari') && !navigator.userAgent.includes('Chrome')) {
+            document.addEventListener('DOMContentLoaded', () => {
+                const menuContent = document.querySelector('.menu-sections');
+                if (menuContent) {
+                    menuContent.style.transform = 'none';
+                    menuContent.style.transition = 'none';
+                }
+            });
+        }
+
+        // Auto-hide back button after 2s; show on scroll
+        document.addEventListener('DOMContentLoaded', () => {
+            const backButton = document.querySelector('.back-button');
+            if (!backButton) return;
+            let hideTimeout;
+
+            const hideButton = () => backButton.classList.add('hidden');
+            const showButton = () => {
+                backButton.classList.remove('hidden');
+                clearTimeout(hideTimeout);
+                hideTimeout = setTimeout(hideButton, 2000);
+            };
+
+            // initial hide after 2 seconds
+            hideTimeout = setTimeout(hideButton, 2000);
+
+            // show on scroll and restart timer
+            window.addEventListener('scroll', showButton, { passive: true });
+        });
+    </script>
+</body>
+</html> 

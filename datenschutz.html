@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Datenschutz – Spaghetti Oper</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <style>
+    .privacy-page { padding: 100px 0; background: #fafafa; }
+    .privacy-hero { text-align: center; margin-top: 80px; }
+    .privacy-hero .logo { height: 140px; filter: brightness(1.2) contrast(1.2); }
+    .privacy-container { max-width: 1000px; margin: 40px auto; padding: 25px; }
+    .privacy-card {
+      background: linear-gradient(135deg, #f4f0e6 0%, #e8dcc0 50%, #d4af37 100%);
+      border: 3px solid; border-image: linear-gradient(45deg, #8b4513, #d4af37, #654321, #b8860b) 1;
+      box-shadow: inset 0 0 20px rgba(244,240,230,0.5), 0 8px 25px rgba(101,67,33,0.25);
+      padding: 30px; border-radius: 12px;
+    }
+    .privacy-card h1 { font-family: 'Playfair Display', serif; font-weight: 900; color: #654321; text-align: center; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 2px; text-shadow: 2px 2px 0 #d4af37, 3px 3px 6px rgba(101,67,33,.3); font-size: clamp(2.1rem, 5.8vw, 3rem); }
+    .privacy-card h2 { color: #654321; margin-top: 24px; margin-bottom: 10px; font-family: 'Playfair Display', serif; text-shadow: 1px 1px 0 #d4af37; font-size: clamp(1.35rem, 4.5vw, 2.2rem); }
+    .privacy-card p, .privacy-card li { color: #3d2914; line-height: 1.8; font-weight: 600; font-size: clamp(1.08rem, 3.1vw, 1.25rem); }
+    .privacy-card a { color: #8b4513; text-decoration: underline; word-break: break-word; overflow-wrap: anywhere; }
+    .privacy-card p, .privacy-card li, .privacy-card h1, .privacy-card h2 { word-break: break-word; overflow-wrap: anywhere; hyphens: auto; -webkit-hyphens: auto; }
+    .back-nav { text-align: center; margin-top: 24px; }
+    .back-nav a { display: inline-block; padding: 10px 18px; border-radius: 30px; text-decoration: none; font-weight: 700; background: linear-gradient(135deg, #d4af37, #b8860b); color: #fff; box-shadow: 0 4px 12px rgba(212,175,55,.35); }
+    .back-button {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: inline-block;
+      padding: 10px 20px;
+      font-size: 16px;
+      font-weight: bold;
+      color: #fff;
+      text-transform: uppercase;
+      text-decoration: none;
+      border: none;
+      border-radius: 50px;
+      background: linear-gradient(145deg, #d4af37, #ffd700, #d4af37);
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+      overflow: hidden;
+      cursor: pointer;
+      z-index: 1000;
+      font-family: 'Playfair Display', serif;
+      opacity: 1;
+    }
+
+    .back-button::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.3) 50%, rgba(255, 255, 255, 0) 100%);
+      transition: all 0.5s ease;
+    }
+
+    .back-button:hover::before {
+      left: 100%;
+    }
+
+    .back-button:hover {
+      transform: translateX(-50%) scale(1.05);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .back-button.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .back-button i {
+      margin-right: 8px;
+    }
+
+    /* Responsive padding tweaks for small screens */
+    @media (max-width: 768px) {
+      .privacy-container { padding: 15px; }
+      .privacy-card { padding: 20px; }
+      .back-button { bottom: 15px; padding: 10px 20px; font-size: 0.9rem; }
+    }
+    @media (max-width: 480px) {
+      .privacy-container { padding: 12px; }
+      .privacy-card { padding: 16px; }
+      .back-button { bottom: 10px; padding: 8px 16px; font-size: 0.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+         <img src="assets/images/finalLogo.png" alt="Spaghetti Oper Logo" class="nav-logo-img" />
+      </div>
+      <ul class="nav-menu">
+        <li><a href="index.html#home" class="nav-link">Start</a></li>
+        <li><a href="index.html#about" class="nav-link">Über uns</a></li>
+        <li><a href="index.html#menu" class="nav-link">Speisekarte</a></li>
+        <li><a href="index.html#reservation" class="nav-link">Reservierung</a></li>
+        <li><a href="index.html#contact" class="nav-link">Kontakt</a></li>
+      </ul>
+      <div class="hamburger">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+  <a href="index.html#impressum" class="back-button"><i class="fas fa-arrow-left" style="margin-right:8px;"></i>Zurück</a>
+
+  <section class="privacy-page">
+    <div class="privacy-container">
+      <div class="privacy-card">
+        <h1>Datenschutz</h1>
+        <p>Diese Datenschutzerklärung informiert Sie über Art, Umfang und Zweck der Verarbeitung von personenbezogenen Daten innerhalb unseres Onlineangebotes und der mit ihm verbundenen Webseiten, Funktionen und Inhalte.</p>
+
+        <h2>Verantwortlicher</h2>
+        <p><strong>Spaghetti Oper im Neuen Geheimrat, Herr Khouder</strong><br/>K2, 31, 68159 Mannheim<br/>E-Mail: info@spaghetti-oper.de<br/>Telefon: 0621 151964</p>
+
+        <h2>Hosting und Zugriffsdaten</h2>
+        <p>Unser Hosting-Provider verarbeitet Zugriffsdaten (Server-Logfiles), die IP-Adresse, Datum und Uhrzeit der Anfrage, übertragene Datenmenge, Meldung über erfolgreichen Abruf, Browsertyp nebst Version und das Betriebssystem des Nutzers umfassen. Die Verarbeitung erfolgt auf Grundlage unseres berechtigten Interesses an einer sicheren und stabilen Bereitstellung des Angebots.</p>
+
+        <h2>Kontaktaufnahme</h2>
+        <p>Bei der Kontaktaufnahme (z. B. per E-Mail oder Formular) werden die Angaben des Nutzers zur Bearbeitung der Kontaktanfrage sowie deren Abwicklung verarbeitet. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO.</p>
+
+        <h2>Reservierungen</h2>
+        <p>Sofern Sie eine Reservierung über unser Formular tätigen, verarbeiten wir die dort eingegebenen Daten ausschließlich zur Bearbeitung Ihrer Anfrage und zur Durchführung der Reservierung.</p>
+
+        <h2>Eingebettete Inhalte (Google Maps)</h2>
+        <p>Wir binden Kartenmaterial von Google Maps ein. Anbieter ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Beim Aufruf der Seite mit eingebetteter Karte werden Daten (u. a. IP-Adresse) an Google übertragen. Weitere Informationen finden Sie in der Datenschutzerklärung von Google unter <a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
+
+        <h2>OpenStreetMap/Leaflet (Alternative)</h2>
+        <p>Alternativ können Karten von OpenStreetMap eingebunden sein (Anbieter: OpenStreetMap Foundation). Dabei können technische Zugriffsdaten verarbeitet werden.</p>
+
+        <h2>Ihre Rechte</h2>
+        <ul>
+          <li>Auskunft über Ihre bei uns gespeicherten Daten (Art. 15 DSGVO)</li>
+          <li>Berichtigung unrichtiger oder Vervollständigung (Art. 16 DSGVO)</li>
+          <li>Löschung (Art. 17 DSGVO) bzw. Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
+          <li>Datenübertragbarkeit (Art. 20 DSGVO)</li>
+          <li>Widerspruch gegen die Verarbeitung (Art. 21 DSGVO)</li>
+        </ul>
+
+        <h2>Beschwerderecht bei der Aufsichtsbehörde</h2>
+        <p>Sie haben das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Zuständig ist u. a. der Landesbeauftragte für den Datenschutz Baden-Württemberg.</p>
+
+        <h2>Änderungen</h2>
+        <p>Wir behalten uns vor, diese Datenschutzerklärung anzupassen, damit sie stets den aktuellen rechtlichen Anforderungen entspricht oder um Änderungen unserer Leistungen in der Datenschutzerklärung umzusetzen.</p>
+
+        
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-logo">
+            <img src="assets/images/finalLogo.png" alt="Spaghetti Oper Logo" class="footer-logo-img" />
+          </div>
+          <p>Authentische Küche seit über 40 Jahren</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Öffnungszeiten</h4>
+          <p>Mo: Geschlossen</p>
+          <p>Di-Sa: 17:00 - 1:30</p>
+          <p>So: 17:00 - 00:00</p>
+          <p>Warme Küche bis 30 Min. vor Schluss</p>
+        </div>
+        <div class="footer-section">
+          <h4>Kontakt</h4>
+          <p>0621 151964</p>
+          <p>info@spaghetti-oper.de</p>
+          <p>K2, 31, 68159 Mannheim</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Spaghetti Oper. Alle Rechte vorbehalten.</p>
+      </div>
+    </div>
+  </footer>
+  <script>
+    // Back button: auto-hide after 2s of no scroll; show on scroll
+    document.addEventListener('DOMContentLoaded', () => {
+      const backButton = document.querySelector('.back-button');
+      if (!backButton) return;
+      let hideTimeout;
+
+      const hideButton = () => backButton.classList.add('hidden');
+      const showButton = () => {
+        backButton.classList.remove('hidden');
+        clearTimeout(hideTimeout);
+        hideTimeout = setTimeout(hideButton, 2000);
+      };
+
+      hideTimeout = setTimeout(hideButton, 2000);
+      window.addEventListener('scroll', showButton, { passive: true });
+    });
+  </script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spaghetti Oper - Authentische Küche</title>
+    <meta name="description" content="Erleben Sie authentische Küche in unserem Restaurant Spaghetti Oper. Frische Zutaten, traditionelle Rezepte und warme Atmosphäre.">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                 <img src="assets/images/finalLogo.png" alt="Spaghetti Oper Logo" class="nav-logo-img">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Start</a></li>
+                <li><a href="#about" class="nav-link">Über uns</a></li>
+                <li><a href="#menu" class="nav-link">Speisekarte</a></li>
+                <li><a href="#reservation" class="nav-link">Reservierung</a></li>
+                <li><a href="#contact" class="nav-link">Kontakt</a></li>
+                 <li><a href="#impressum" class="nav-link">Impressum</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+        </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Über das Restaurant</h2>
+                    <p class="about-description">
+                        In der Herzen der Stadt Mannheim, wo Tradition auf Leidenschaft trifft, öffnen wir seit über vier Jahrzehnten 
+                        unsere Türen für Gäste, die mehr als nur eine Mahlzeit suchen. Hier, in unserem Spaghetti Oper, 
+                        wird jede Pasta noch heute von Hand geformt – ein Handwerk, das von Generation zu Generation 
+                        weitergegeben wurde.
+                    </p>
+                    <p class="about-description">
+                        Unsere Küche erzählt eine Geschichte durch jeden Bissen: Von den klassischen Spaghetti 
+                        bis zu unseren berühmten grünen Nudeln, jede Portion wird mit Zutaten zubereitet, die wir 
+                        sorgfältig ausgewählt haben. Wir glauben an die Kraft der Einfachheit – wo Qualität über 
+                        Quantität steht und jeder Teller mit Liebe angerichtet wird.
+                    </p>
+                    <p class="about-description">
+                        <span class="vegan-highlight">Jetzt auch Vegan <i class="fas fa-seedling"></i></span> – 
+                        weil wir glauben, dass authentische Küche für jeden zugänglich sein sollte. 
+                        Unsere veganen Gerichte sind genauso liebevoll zubereitet und spiegeln die gleiche 
+                        Leidenschaft für Geschmack und Tradition wieder.
+                    </p>
+                    <div class="about-signature">
+                        <p>Ihr Team der</p>
+                        <div class="restaurant-logo">
+                            <img src="assets/images/finalLogo.png" alt="Spaghetti Oper Logo" class="signature-logo-img">
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                     <img src="assets/images/dotimage.png" alt="Spaghetti Oper Restaurant" class="restaurant-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2>Unsere Speisekarte</h2>
+            <p class="menu-intro">Entdecken Sie unsere authentischen Gerichte</p>
+            <div class="menu-button-container" style="text-align: center; margin: 30px 0;">
+                <a href="speisekarte.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 30px;">
+                    <i class="fas fa-utensils" style="margin-right: 8px;"></i>
+                    Vollständige Speisekarte ansehen
+                </a>
+            </div>
+            
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="empfehlung">Empfehlung</button>
+                <button class="category-btn" data-category="vorspeisen">Vorspeisen</button>
+                <button class="category-btn" data-category="salate">Salate</button>
+                <button class="category-btn" data-category="klassiker">Spaghetti-Klassiker</button>
+                <button class="category-btn" data-category="dessert">Dessert</button>
+            </div>
+
+            <div class="menu-items">
+                <!-- Empfehlung -->
+                <div class="menu-category active" id="empfehlung">
+                    <div class="menu-item">
+                         <div class="item-image">
+                             <div class="image-placeholder">
+                                 <i class="fas fa-star"></i>
+                             </div>
+                         </div>
+                        <div class="item-content">
+                            <h3>Rucola mit frisch gehobeltem Parmesan und Tomaten, Brotkorb</h3>
+                            <span class="price">12,00 €</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                         <div class="item-image">
+                             <div class="image-placeholder">
+                                 <i class="fas fa-utensils"></i>
+                             </div>
+                         </div>
+                        <div class="item-content">
+                            <h3>Spaghetti mit gebratenem Rucola, Kirschtomaten und Chili</h3>
+                            <span class="price">15,50 €</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                         <div class="item-image">
+                             <div class="image-placeholder">
+                                 <i class="fas fa-fish"></i>
+                             </div>
+                         </div>
+                        <div class="item-content">
+                            <h3>Garnelen in Mango-Chilisahnesauce an grünen Spaghetti</h3>
+                            <span class="price">26,00 €</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                         <div class="item-image">
+                             <div class="image-placeholder">
+                                 <i class="fas fa-utensils"></i>
+                             </div>
+                         </div>
+                        <div class="item-content">
+                            <h3>Würfel von Schweinefilet in Dijonsenfsahnesauce mit Birnen und grünen Nudeln</h3>
+                            <span class="price">22,00 €</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vorspeisen -->
+                <div class="menu-category" id="vorspeisen">
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-bowl-food"></i>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h3>Cremige Tomatensuppe mit Sahne</h3>
+                            <span class="price">5,50 €</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-drumstick-bite"></i>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h3>Carpaccio vom argentinischen Rinderfilet</h3>
+                            <span class="price">15,00 €</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-cheese"></i>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h3>Gebackener Balkan-Käse mit Peperoni, Oliven und Knoblauch</h3>
+                            <span class="price">10,00 €</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-cheese"></i>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h3>Caprese – Tomaten mit Mozzarella und Basilikum</h3>
+                            <span class="price">10,00 €</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Salate -->
+                <div class="menu-category" id="salate">
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h3>Bunter Salat mit Früchten, Chicorée, Tomaten und Gurken</h3>
+                            <span class="price">11,50 €</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h3>Feldsalat mit Speck und Crôutons (klein)</h3>
+                            <span class="price">6,50 €</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h3>Feldsalat mit Speck und Crôutons (groß)</h3>
+                            <span class="price">12,00 €</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h3>Kleiner bunter Salat mit Chicorée, Tomaten und Gurken</h3>
+                            <span class="price">5,50 €</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Spaghetti-Klassiker -->
+                <div class="menu-category" id="klassiker">
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h3>Cassio an Tomatensauce</h3>
+                            <span class="price">10,00 €</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h3>Radames an Bolognese</h3>
+                            <span class="price">12,00 €</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h3>Traviata an Gorgonzola und Sahne</h3>
+                            <span class="price">15,50 €</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h3>Othello an Basilikum-Pesto und Sahne</h3>
+                            <span class="price">13,00 €</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dessert -->
+                <div class="menu-category" id="dessert">
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-ice-cream"></i>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h3>Warmer Apfelstrudel an Vanilleeis und Sahne</h3>
+                            <span class="price">8,00 €</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-cookie-bite"></i>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h3>Tiramisu</h3>
+                            <span class="price">5,30 €</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-ice-cream"></i>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h3>Mousse au Chocolat</h3>
+                            <span class="price">9,00 €</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-ice-cream"></i>
+                            </div>
+                        </div>
+                        <div class="item-content">
+                            <h3>Vanilleeis mit heißen Himbeeren und Sahne</h3>
+                            <span class="price">10,00 €</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="reservation">
+        <div class="container">
+            <h2>Tisch reservieren</h2>
+            <p class="reservation-intro">Reservieren Sie Ihren Tisch für ein unvergessliches kulinarisches Erlebnis</p>
+            
+            <div class="reservation-content">
+                <div class="reservation-form">
+                    <form id="reservationForm">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-Mail *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefon *</label>
+                            <input type="tel" id="phone" name="phone" required aria-required="true" pattern="^[+0-9][0-9\s\-/()]{5,}$" title="Bitte geben Sie eine gültige Telefonnummer ein (Ziffern, Leerzeichen, +, -, /, Klammern).">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Datum *</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Uhrzeit *</label>
+                                <select id="time" name="time" required>
+                                    <option value="">Uhrzeit wählen</option>
+                                    <option value="18:00">18:00</option>
+                                    <option value="18:30">18:30</option>
+                                    <option value="19:00">19:00</option>
+                                    <option value="19:30">19:30</option>
+                                    <option value="20:00">20:00</option>
+                                    <option value="20:30">20:30</option>
+                                    <option value="21:00">21:00</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Anzahl Gäste *</label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Anzahl wählen</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 Personen</option>
+                                <option value="3">3 Personen</option>
+                                <option value="4">4 Personen</option>
+                                <option value="5">5 Personen</option>
+                                <option value="6">6 Personen</option>
+                                <option value="7+">7+ Personen</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Nachricht (optional)</label>
+                            <textarea id="message" name="message" rows="3"></textarea>
+                        </div>
+                        <p>* Nicht wahrgenommene Termine blockieren Kapazitäten und verursachen Ausfälle. Mit einer <strong>No-Show-Gebühr</strong> schaffen wir Fairness und sichern die Qualität unserer Leistungen</p>
+                        <button type="submit" class="btn btn-primary">Reservierung bestätigen</button>
+                        <p>No-Show-Gebühr p.P. 20,00 €</p>
+                    </form>
+                </div>
+                <div class="reservation-info">
+                    <h3>Öffnungszeiten</h3>
+                    <div class="hours">
+                        <div class="hour-item">
+                            <span>Montag</span>
+                            <span>Geschlossen</span>
+                        </div>
+                        <div class="hour-item">
+                            <span>Di - Sa</span>
+                            <span>17:00 - 1:30</span>
+                        </div>
+                        <div class="hour-item">
+                            <span>Sonntag</span>
+                            <span>17:00 - 00:00</span>
+                        </div>
+                        <div class="hour-item">
+                            <span>Warme Küche</span>
+                            <span>bis 30 Min. vor Schluss</span>
+                        </div>
+                    </div>
+                    <div class="contact-info">
+                        <h3>Kontakt</h3>
+                        <p><i class="fas fa-phone"></i> 0621 151964</p>
+                        <p><i class="fas fa-envelope"></i> info@spaghetti-oper.de</p>
+                        <p><i class="fas fa-map-marker-alt"></i> K2, 31, 68159 Mannheim</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Kontakt</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Besuchen Sie uns</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>K2, 31<br>68159 Mannheim<br>Deutschland</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefon</h4>
+                            <p>0621 151964</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>E-Mail</h4>
+                            <p>info@spaghetti-oper.de</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                                                     <h4>Öffnungszeiten</h4>
+                         <p>Mo: Geschlossen<br>Di-Sa: 17:00 - 1:30<br>So: 17:00 - 00:00<br>Warme Küche bis 30 Min. vor Schluss</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Nachricht senden</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="contactName">Name *</label>
+                            <input type="text" id="contactName" name="contactName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">E-Mail *</label>
+                            <input type="email" id="contactEmail" name="contactEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Betreff</label>
+                            <input type="text" id="contactSubject" name="contactSubject">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Nachricht *</label>
+                            <textarea id="contactMessage" name="contactMessage" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Nachricht senden</button>
+                    </form>
+                </div>
+
+                <!-- Interactive Map + Directions -->
+                <div class="contact-container">
+                    <div class="directions">
+                        <h3>Wegbeschreibung</h3>
+                        <p><strong>Adresse:</strong> K2, 31, 68159 Mannheim – im Herzen der Mannheimer K‑Quadrate.</p>
+                        <p><strong>Auto:</strong> Beschilderung Richtung Innenstadt/Paradeplatz folgen. Nahe Parkhäuser: „Paradeplatz“, „Kunsthalle“, „Q6/Q7“ (je ca. 5–7 Gehmin.).</p>
+                        <p><strong>ÖPNV:</strong> Ab Mannheim Hbf mit Linie 2/3/4/5/6 bis „Paradeplatz“, anschließend ca. 4 Gehmin. Richtung K‑Quadrate (K2).</p>
+                        <p><strong>Zu Fuß:</strong> In der Karten-App „K2, 31“ eingeben; der Eingang liegt straßenseitig gut sichtbar.</p>
+                    </div>
+                    <div class="map-container" aria-label="Karte – Standort Spaghetti Oper, K2, 31, 68159 Mannheim">
+                        <iframe
+                            src="https://www.google.com/maps?q=Spaghetti+Oper+K2+31+68159+Mannheim&z=17&output=embed"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                     <img src="assets/images/finalLogo.png" alt="Spaghetti Oper Logo" class="footer-logo-img">
+                    </div>
+                    <p>Authentische Küche seit über 40 Jahren</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/17ST4znQ97/?mibextid=wwXlfr"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/spaghettioper_offiziell?igsh=bzY4ZDZmY3lrNTJo"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@spaghettioper_offiziell?_t=ZN-906rMxMrx7W&_r=1"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                                 <div class="footer-section">
+                     <h4>Öffnungszeiten</h4>
+                     <p>Mo: Geschlossen</p>
+                     <p>Di-Sa: 17:00 - 1:30</p>
+                     <p>So: 17:00 - 00:00</p>
+                     <p>Warme Küche bis 30 Min. vor Schluss</p>
+                 </div>
+                <div class="footer-section">
+                    <h4>Kontakt</h4>
+                    <p>0621 151964</p>
+                    <p>info@spaghetti-oper.de</p>
+                    <p>K2, 31, 68159 Mannheim</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Spaghetti Oper. Alle Rechte vorbehalten.</p>
+                <div class="legal-info" id="impressum">
+                    <h4>Impressum</h4>
+                    <p><strong>Verantwortlich:</strong> Spaghetti Oper im Neuen Geheimrat, Herr Khouder</p>
+                    <p><strong>Umsatzsteuer-ID:</strong> DE452517937</p>
+                    <p><strong>Aufsichtsbehörde:</strong> Stadt Mannheim, Fachbereich Sicherheit und Ordnung, Karl-Ludwig-Str. 28-30, 68165 Mannheim</p>
+                    <p><a href="datenschutz.html">Datenschutzbestimmungen</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+      <script src="assets/js/script.js"></script>
+    <script>
+      // Enable map interaction on demand so page scroll works on mobile
+      document.addEventListener('DOMContentLoaded', () => {
+        const mapContainer = document.querySelector('.map-container');
+        if (!mapContainer) return;
+        const enable = () => mapContainer.classList.add('is-interactive');
+        const disable = () => mapContainer.classList.remove('is-interactive');
+
+        mapContainer.addEventListener('click', enable);
+        mapContainer.addEventListener('mouseleave', disable);
+        mapContainer.addEventListener('touchstart', enable, { passive: true });
+        mapContainer.addEventListener('touchend', disable);
+      });
+    </script>
+</body>
+</html> 
